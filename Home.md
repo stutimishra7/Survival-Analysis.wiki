@@ -1,1 +1,1 @@
-## Welcome to the Survival-Analysis wiki!
+## Welcome to the Survival-Analysis
