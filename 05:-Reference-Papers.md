@@ -14,6 +14,14 @@
 1. https://www.nature.com/articles/s41598-021-84787-5
 1. https://www.nature.com/articles/s41598-022-06841-0
 1. https://www.nature.com/articles/s41598-020-77220-w
+https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006076
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7710563/
+https://pubmed.ncbi.nlm.nih.gov/32239176/
+https://pubmed.ncbi.nlm.nih.gov/34295561/
+https://eurjmedres.biomedcentral.com/articles/10.1186/s40001-023-01058-x
+https://arxiv.org/abs/1606.00931
+https://pubmed.ncbi.nlm.nih.gov/30951460/
+https://pubmed.ncbi.nlm.nih.gov/32548574/
 
 
 
