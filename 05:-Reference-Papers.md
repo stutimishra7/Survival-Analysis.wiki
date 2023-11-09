@@ -1,8 +1,8 @@
-1. 1. https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-019-0624-2
-1. 1. https://pubmed.ncbi.nlm.nih.gov/33484826/
-1. 1. https://pubmed.ncbi.nlm.nih.gov/36282174/
-1. 1. https://www.nature.com/articles/s41598-021-92799-4
-1. 1. https://www.nature.com/articles/s41598-017-11817-6
+1. https://bmcmedgenomics.biomedcentral.com/articles/10.1186/s12920-019-0624-2
+1. https://pubmed.ncbi.nlm.nih.gov/33484826/
+1. https://pubmed.ncbi.nlm.nih.gov/36282174/
+1. https://www.nature.com/articles/s41598-021-92799-4
+1. https://www.nature.com/articles/s41598-017-11817-6
 1. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7355236/
 1. https://www.nature.com/articles/s41467-020-20167-3
 1. https://www.nature.com/articles/s41598-019-43372-7
