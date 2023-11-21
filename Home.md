@@ -1,2 +1,2 @@
-## Welcome to the Survival-Analysis
+## Deep Neural Random Walk based approach for determining Survivability of Cancer patients
 
