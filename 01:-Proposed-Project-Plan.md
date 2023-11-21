@@ -1,13 +1,22 @@
-1. Data Download and Preparation
+* Introduction
 
-2. RWR code usage
+* Problem Statement
 
-3. CoX-Pasnet model architecture
+* Proposed Methodology
 
-4. Matrix preparation using RWR and CoX-Pasnet model
+* Background Study
 
-5. Survival analysis 
+* Data Sources and their Procurement
 
-6. TMB and MSI analysis
+* Exploratory Data Analysis 
 
-7. Correlation between OS, PFS, TMB and MSI using plots
+* Data Preparation & Pre-processing
+
+* Inputs and Outputs of Random-walk module
+
+* Inputs and Outputs to Survival analysis module
+
+* Results and Analysis
+
+* Conclusion & Future Work
+
