@@ -24,6 +24,8 @@ Look into the physiological processes or roles linked to genes that have high ra
 Dynamic Assessment of Gene Importance:
 Examine how random walk scores have changed over time to get a sense of how the significance of genes for survival prediction may alter. Dynamic assessments may reveal genes with distinct effects at different phases of the evolution of a disease, and they can be especially pertinent in longitudinal studies.
 
+**How Survival rates are impacted without Random walk?**
+
 
 
 
