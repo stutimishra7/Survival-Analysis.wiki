@@ -1,1 +1,1 @@
-cdd
+. Random walk scores are often used in network-based analysis to assess the importance of nodes (genes in this context) within a biological network. Here's a general approach:
