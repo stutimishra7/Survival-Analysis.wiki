@@ -39,6 +39,9 @@ Examine how random walk scores have changed over time to get a sense of how the 
 
 **To validate importance of random walk scores in survival analysis**, following tests are performed:
 
+<img width="313" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/85771a2e-7919-46fc-bc54-526a7b8674be">
+
+
 
 
 
