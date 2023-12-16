@@ -1,1 +1,4 @@
-. Random walk scores are often used in network-based analysis to assess the importance of nodes (genes in this context) within a biological network. Here's a general approach:
+When analyzing survival data, random walk scores can be quite useful, especially when examining the significance of certain genes or characteristics in predicting survival outcomes. To determine how long it will take for an event of interest—such as death or relapse—survival analysis is frequently employed in biological research. Random walk scores have the following applications in survival analysis:
+
+Identifying Prognostic Genes:
+Genes can be ranked according to their significance in biological networks using random walk scores. Genes that are key to the network and possibly important for the underlying biological processes may be indicated by high random walk scores. The correlation between random walk scores and survival times can be used to identify prognostic genes, which are linked to survival outcomes.
