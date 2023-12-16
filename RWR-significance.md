@@ -25,6 +25,17 @@ Dynamic Assessment of Gene Importance:
 Examine how random walk scores have changed over time to get a sense of how the significance of genes for survival prediction may alter. Dynamic assessments may reveal genes with distinct effects at different phases of the evolution of a disease, and they can be especially pertinent in longitudinal studies.
 
 **How Survival rates are impacted without Random walk?**
+1. Without incorporating random walk scores or network-based features, traditional survival analysis methods may focus solely on clinical and demographic variables or simple molecular features like gene expression levels or genetic mutations. 
+
+1. Limited Understanding of Network Dynamics:
+
+1. Traditional survival analyses might treat genes as independent variables, neglecting their interactions and dependencies.
+
+1. Survival analyses that do not incorporate network-based features may identify prognostic genes based solely on their individual association with survival outcomes. 
+
+1. Without leveraging network information, the stratification of patient subgroups may be less precise.
+
+1.  Ignoring random walk scores may limit the ability to tailor interventions based on the network properties of genes, potentially missing opportunities for more effective and personalized treatments.
 
 
 
