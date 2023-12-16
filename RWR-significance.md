@@ -64,6 +64,9 @@ Examine how random walk scores have changed over time to get a sense of how the 
 
 <img width="310" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/21ac95e5-122e-4a18-9f97-ec5738c11a90">
 
+<img width="308" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/34543b55-edef-4929-8066-bcee88f78184">
+
+
 
 
 
