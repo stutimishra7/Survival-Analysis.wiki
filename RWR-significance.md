@@ -6,4 +6,7 @@ Genes can be ranked according to their significance in biological networks using
 Feature Selection for Survival Models:
 In survival models, random walk scores can be used as features. Traditional survival models can perform better when network-based scores are used because they capture the intricate relationships and interconnections between genes. The genes that provide the greatest information on survival outcomes can be found using feature selection strategies.
 
+Network-Based Stratification:
+Using the random walk scores of pertinent genes to stratify patients can result in more homogeneous groupings with unique survival patterns. By identifying patient subgroups with similar underlying biological traits, this could enhance personalized medicine techniques and assist customize treatment plans.
+
 
