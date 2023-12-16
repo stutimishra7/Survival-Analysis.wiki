@@ -37,6 +37,8 @@ Examine how random walk scores have changed over time to get a sense of how the 
 
 1.  Ignoring random walk scores may limit the ability to tailor interventions based on the network properties of genes, potentially missing opportunities for more effective and personalized treatments.
 
+**To validate importance of random walk scores in survival analysis**
+
 
 
 
