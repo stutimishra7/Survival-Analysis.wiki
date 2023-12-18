@@ -64,8 +64,6 @@ Fig4 : Visualization of clusters in 3-D space.
 <img width="133" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/0bce2008-86d8-4e83-bf96-9b672d940363">
 Fig5: These are the values obtained after applying Random forest on clustered data
 
-<img width="281" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/b75033f0-dd3e-4cb5-8e1d-aadeea2563fa">
-
 <img width="308" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/34543b55-edef-4929-8066-bcee88f78184">
 
 Fig6: Bar chart showing the feature importance.
@@ -80,6 +78,9 @@ Fig6: Bar chart showing the feature importance.
 
 
 <img width="310" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/21ac95e5-122e-4a18-9f97-ec5738c11a90">
+
+<img width="281" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/b75033f0-dd3e-4cb5-8e1d-aadeea2563fa">
+
 
 
 
