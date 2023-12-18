@@ -50,12 +50,11 @@ To study feature importance, elbow method is used to find out number of clusters
 
 Fig2: Elbow curve showed k=2 to 4 as number of clusters.
 
-<img width="386" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/2a4ed168-a408-42d6-81e1-4d9d3f84e235">
-
 **TSNE plots is being used to study high dimensional feature importance**
 
-Fig3: Visualization of clusters in 2-D space, features are moderately separated.
+<img width="386" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/2a4ed168-a408-42d6-81e1-4d9d3f84e235">
 
+Fig3: Visualization of clusters in 2-D space, features are moderately separated.
 
 <img width="340" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/2178afa9-f268-43e2-b61b-d66d711253c1">
 
