@@ -37,11 +37,12 @@ Examine how random walk scores have changed over time to get a sense of how the 
 
 1.  Ignoring random walk scores may limit the ability to tailor interventions based on the network properties of genes, potentially missing opportunities for more effective and personalized treatments.
 
-**To validate importance of random walk scores in survival analysis**, following tests are performed:
+**To validate importance of random walk scores in survival analysis**, following tests are performed on TCGA-BRCA data-set:
 
 <img width="313" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/85771a2e-7919-46fc-bc54-526a7b8674be">
 
 Fig 1: Heat map showing correlation among RWR score of genes, range shows moderate correlation among them.
+
 
 <img width="314" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/78f9ea20-0ab2-40dc-b732-6354a32da957">
 
