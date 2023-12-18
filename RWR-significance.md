@@ -58,9 +58,10 @@ Fig2: Elbow curve showed k=2 to 4 as number of clusters.
 
 Fig3: Visualization of clusters in 2-D space, features are moderately separated.
 
+Fig4 : Visualization of clusters in 3-D space.
+
 <img width="133" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/0bce2008-86d8-4e83-bf96-9b672d940363">
 
-Fig4 : Visualization of clusters in 3-D space.
 
 <img width="281" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/b75033f0-dd3e-4cb5-8e1d-aadeea2563fa">
 
