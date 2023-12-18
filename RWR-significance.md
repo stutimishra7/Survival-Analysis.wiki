@@ -62,6 +62,7 @@ Fig4 : Visualization of clusters in 3-D space.
 **Feature importance was also obtained with help of Random Forest**
 
 <img width="133" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/0bce2008-86d8-4e83-bf96-9b672d940363">
+
 Fig5: These are the values obtained after applying Random forest on clustered data
 
 <img width="308" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/34543b55-edef-4929-8066-bcee88f78184">
