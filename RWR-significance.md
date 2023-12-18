@@ -43,7 +43,6 @@ Examine how random walk scores have changed over time to get a sense of how the 
 
 Fig 1: Heat map showing correlation among RWR score of genes, range shows moderate correlation among them.
 
-
 To study feature importance, elbow method is used to find out number of clusters
 
 <img width="314" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/78f9ea20-0ab2-40dc-b732-6354a32da957">
@@ -60,10 +59,14 @@ Fig3: Visualization of clusters in 2-D space, features are moderately separated.
 
 Fig4 : Visualization of clusters in 3-D space.
 
-<img width="133" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/0bce2008-86d8-4e83-bf96-9b672d940363">
+**Feature importance was also obtained with help of Random Forest**
 
+<img width="133" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/0bce2008-86d8-4e83-bf96-9b672d940363">
+Fig5: These are the values obtained after applying Random forest on clustered data
 
 <img width="281" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/b75033f0-dd3e-4cb5-8e1d-aadeea2563fa">
+
+Fig6: Bar chart showing the feature importance.
 
 <img width="301" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/804ce456-c6f0-4025-9444-1a87b77fe6ad">
 
