@@ -52,11 +52,15 @@ Fig2: Elbow curve showed k=2 to 4 as number of clusters.
 
 <img width="386" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/2a4ed168-a408-42d6-81e1-4d9d3f84e235">
 
+**TSNE plots is being used to study high dimensional feature importance**
 
 <img width="340" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/2178afa9-f268-43e2-b61b-d66d711253c1">
 
+Fig3: Visualization of clusters in 2-D space, features are moderately separated.
 
 <img width="133" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/0bce2008-86d8-4e83-bf96-9b672d940363">
+
+Fig4 : Visualization of clusters in 3-D space.
 
 <img width="281" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/b75033f0-dd3e-4cb5-8e1d-aadeea2563fa">
 
