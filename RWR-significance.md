@@ -82,6 +82,8 @@ Receiver Operating Characteristic (ROC) analysis and the calculation of the Area
 
 <img width="281" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/b75033f0-dd3e-4cb5-8e1d-aadeea2563fa">
 
+Fig8: AUC obtained for TCGA-BRCA is moderate with RWR features.
+
 
 
 
