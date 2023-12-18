@@ -66,6 +66,8 @@ Fig5: These are the values obtained after applying Random forest on clustered da
 
 <img width="281" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/b75033f0-dd3e-4cb5-8e1d-aadeea2563fa">
 
+<img width="308" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/34543b55-edef-4929-8066-bcee88f78184">
+
 Fig6: Bar chart showing the feature importance.
 
 <img width="301" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/804ce456-c6f0-4025-9444-1a87b77fe6ad">
@@ -79,7 +81,6 @@ Fig6: Bar chart showing the feature importance.
 
 <img width="310" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/21ac95e5-122e-4a18-9f97-ec5738c11a90">
 
-<img width="308" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/34543b55-edef-4929-8066-bcee88f78184">
 
 
 
