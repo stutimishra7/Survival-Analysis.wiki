@@ -75,16 +75,9 @@ Fig6:Bar chart showing the feature importance.
 
 Fig7: P-values are less than 0.05 that shows RWR scores of genes are quite significant 
 
-<img width="68" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/7b5049a1-9e67-4623-98a6-44a0a1036c5a">
+**ROC-AUC analysis was also being done for RWR score on clustered data:**
 
-
-<img width="301" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/804ce456-c6f0-4025-9444-1a87b77fe6ad">
-
-
-<img width="66" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/3b05cc11-3884-4be1-af77-ca2e35b69a06">
-
-
-
+Receiver Operating Characteristic (ROC) analysis and the calculation of the Area Under the Curve (AUC) are commonly used to evaluate the predictive performance of survival models, including those incorporating random walk scores. A higher AUC indicates better discriminatory power.
 
 
 <img width="281" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/b75033f0-dd3e-4cb5-8e1d-aadeea2563fa">
