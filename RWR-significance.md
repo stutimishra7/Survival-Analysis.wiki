@@ -69,6 +69,12 @@ Fig5: These are the values obtained after applying Random forest on clustered da
 
 Fig6:Bar chart showing the feature importance.
 
+**To study significance of features, F-one way test was also performed**
+
+<img width="310" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/21ac95e5-122e-4a18-9f97-ec5738c11a90">
+
+Fig7: P-values are less than 0.05 that shows RWR scores of genes are quite significant 
+
 <img width="68" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/7b5049a1-9e67-4623-98a6-44a0a1036c5a">
 
 
@@ -80,7 +86,6 @@ Fig6:Bar chart showing the feature importance.
 
 
 
-<img width="310" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/21ac95e5-122e-4a18-9f97-ec5738c11a90">
 
 <img width="281" alt="image" src="https://github.com/stutimishra7/Survival-Analysis/assets/104989737/b75033f0-dd3e-4cb5-8e1d-aadeea2563fa">
 
