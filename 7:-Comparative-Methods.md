@@ -2,7 +2,7 @@ In comparing survival analysis methods, the Cox proportional hazards model with 
 
 1.**Deepsurv**:DeepSurv implements a deep learning generalization of the Cox proportional hazards model using Theano and Lasagne.DeepSurv has an advantage over traditional Cox regression because it does not require an a priori selection of covariates, but learns them adaptively.However, DeepSurv is good for  only low dimensional data.
 
-2. **DeepHit**:
+2.**DeepHit**:
 
 1. what is Comparative methods.
 2. descriptions of all methods.
