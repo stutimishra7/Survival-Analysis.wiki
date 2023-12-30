@@ -26,9 +26,9 @@ Fig: Snippet of intermediate output obtained
 
 Once Random walk is run for seeds, entire matrix of unique Random walk score for each gene present in the mutated gene list and for each patient is obtained that has:
 
-**Number of rows**: number of unique patients
+Number of rows: number of unique patients
 
-**Number of columns**: number of genes present in the Cosmic data-base genes list.
+Number of columns: number of genes present in the Cosmic data-base genes list.
 
 <img width="583" alt="image" src="https://github.com/sakshig26/Survival-Analysis/assets/104989737/f73e61a3-1669-476d-823f-1ee934c42af9">
 
@@ -36,7 +36,7 @@ Fig: Unique RWR score matrix of genes
 
 This matrix is further split into train, test and validation to prepare module for next module.
 
-**Step 5:** Data Preparation for Deep Neural Network module
+**Step 5: Data Preparation for Deep Neural Network module**
 
 To the matrices obtained above, some piece of information is appended so that it can be fed into the proposed architecture. The information include:
 1. Overall Survival Months
@@ -49,9 +49,9 @@ This additional information is quite beneficial for Cox-PH model for finding out
 
 This statistical method is employed to examine the correlation between an individual's survival time and one or more predictor variables when the proportional hazards assumption is true, the Cox Proportional-Hazards model is especially helpful because it does not make any assumptions about the survival time distribution. The Cox model makes the assumption that the hazard ratios between any two people remain constant across time, and the hazard function depicts the instantaneous failure rate at any given time. The output of this module is prognostic Index that act as input to the last model that is survival analysis.
 
-**Prognostic Index**
+**Prognostic Index:**
 A prognosis index, which can also be used to assess the risk or probability of a specific result, is a numerical summary of data from numerous prognostic factors. It is sometimes referred to as a prognostic score or prognostic model. Prognostic factors are characteristics linked to the probability of a particular event or result, like the recurrence, progression, or survival of a disease.
 
-**Step 6:** Survival Analysis Model
+**Step 6: Survival Analysis Model**
 
 The Kaplan-Meier estimator is a non-parametric technique for estimating the survival function. The prognostic Index obtained from above is given to Kaplan-Meier along with time-to-event data and event type to find overall survivability of the patients. Based on threshold set for median value of PI, two groups are formed for the patients: one below and one above threshold and survival curves are obtained and p-value that signifies survival probabilities are also obtained.
