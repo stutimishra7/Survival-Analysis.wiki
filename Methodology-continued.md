@@ -55,8 +55,3 @@ A prognosis index, which can also be used to assess the risk or probability of a
 **Step 6:** Survival Analysis Model
 
 The Kaplan-Meier estimator is a non-parametric technique for estimating the survival function. The prognostic Index obtained from above is given to Kaplan-Meier along with time-to-event data and event type to find overall survivability of the patients. Based on threshold set for median value of PI, two groups are formed for the patients: one below and one above threshold and survival curves are obtained and p-value that signifies survival probabilities are also obtained.
-
-![Screenshot 2023-07-31 211834](https://github.com/sakshig26/Survival-Analysis/assets/104989737/12c31e10-d93b-4cb9-a36e-30ead095f9f1)
-
-Fig: An example of Survival curve obtained for two group of patients
- 
