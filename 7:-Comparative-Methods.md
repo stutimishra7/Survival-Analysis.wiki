@@ -1,3 +1,6 @@
+In comparing survival analysis methods, the Cox proportional hazards model with the Random with restart Network (Cox-RWRNet) emerges as the superior model based on the concordance index (c-index). The c-index, a widely utilized metric for evaluating the predictive accuracy of survival models, indicates the proportion of correctly ordered pairs of survival times. In this comparative study, the Cox-RWRNet consistently outperforms other models, including deepsurv, deepheat, and pmf, in terms of c-index values. This signifies that the Cox-RWRNet demonstrates enhanced discriminative power and accuracy in predicting survival outcomes. The superior performance of Cox-RWRNet highlights its potential as an effective tool for survival analysis, particularly when compared to alternative methods in the context of the specific dataset or application under consideration.
+
+
 1. what is Comparative methods.
 2. descriptions of all methods.
 
