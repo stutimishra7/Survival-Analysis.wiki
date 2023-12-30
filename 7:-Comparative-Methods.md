@@ -1,3 +1,4 @@
+Comparative methods help evaluate the performance of a new algorithm against existing or established methods. This comparison helps to gauge how well their approach performs in relation to established baselines, which is crucial for assessing advancements. This aids in validating the effectiveness of new techniques by comparing against known methods through which we can verify whether their model achieves better performance, providing confidence in the proposed solution.
 
 1.**Deepsurv**:DeepSurv implements a deep learning generalization of the Cox proportional hazards model using Theano and Lasagne.DeepSurv has an advantage over traditional Cox regression because it does not require an a priori selection of covariates, but learns them adaptively.However, DeepSurv is good for  only low dimensional data.
 
