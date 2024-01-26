@@ -4,7 +4,7 @@ Comparative methods help evaluate the performance of a new algorithm against exi
 
 2.**DeepHit**: One of the first survival analysis approach based on deep learning to compute survival times is proposed and applied on a breast cancer dataset is called DeepHit. DeepHit makes no assumptions about the underlying stochastic process. 
 
-![image](https://github.com/stutimishra7/Survival-Analysis/assets/105044948/82c06407-4951-4954-9c47-a20c8af44844)
+![image](https://github.com/stutimishra7/Survival-Analysis/assets/70698090/2935269c-fd79-4352-a76e-9459e42629a0)
 
 In comparing survival analysis methods, the Cox proportional hazards model with the Random with restart Network (Cox-RWRNet) emerges as the superior model based on the concordance index (c-index). The c-index, a widely utilized metric for evaluating the predictive accuracy of survival models, indicates the proportion of correctly ordered pairs of survival times. 
 
